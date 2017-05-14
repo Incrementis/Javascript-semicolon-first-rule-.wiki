@@ -1,3 +1,26 @@
 # Welcome to the Javascript-semicolon-first-rule- wiki!
 
-STILL IN WORK!
+The rules of using semicolons in Javascript does not follow just one rule and should be learned, because its usage can evoke some trouble if not known.
+
+There are exactly three rules which should be remembered. This repository observes the first. The other two can be found here:
+
+* Second Rule(STILL IN WORK!)
+* Third Rule(STILL IN WORK!)
+
+The first rule says - insert semicolons:
+
+1. Before a "**{**"
+2. After newline(s)
+3. End of the program input
+
+
+## Content
+The user interaction part should looks like the content as seen below by starting "**index.html**" in a web browser.
+
+![ERROR: No Image was found!](https://github.com/Incrementis/Javascript-semicolon-first-rule-/blob/master/wiki_images/Figure1.jpg)
+
+The core part is found in the file "**result.js**" and specifically in functions _**calculate**_ and _**changeSign**_.
+
+Both functions are not seperated with a semicolon and _**calculate**_ uses no semicolon at all in its definition.
+
+To use the project just download the files and execute "index.html". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
