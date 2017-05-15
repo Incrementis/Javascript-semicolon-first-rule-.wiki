@@ -7,7 +7,7 @@ There are exactly three rules which should be remembered. This repository observ
 * Second Rule(STILL IN WORK!)
 * Third Rule(STILL IN WORK!)
 
-The first rule says - insert semicolons:
+Javascript inserts internally semicolons. According to first rule:
 
 1. Before a "**{**"
 2. After newline(s)
