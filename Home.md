@@ -23,4 +23,4 @@ The core part is found in the file "**result.js**" and specifically in functions
 
 Both functions are not seperated with a semicolon and _**calculate**_ uses no semicolon at all in its definition.
 
-To use the project just download the files and execute "index.html". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
+To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
