@@ -4,7 +4,7 @@ The rules of using semicolons in Javascript does not follow just one rule and sh
 
 There are exactly three rules which should be remembered. This repository observes the first. The other two can be found here:
 
-* Second Rule(STILL IN WORK!)
+* [Second rule](https://github.com/Incrementis/Javascript-semicolon-second-rule-/wiki)
 * Third Rule(STILL IN WORK!)
 
 Javascript inserts internally semicolons. According to first rule:
