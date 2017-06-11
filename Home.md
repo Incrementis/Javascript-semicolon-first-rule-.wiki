@@ -15,7 +15,7 @@ Javascript inserts internally semicolons. According to first rule:
 
 
 ## Content
-The user interaction part should looks like the content as seen below by starting "**index.html**" in a web browser.
+The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
 
 ![ERROR: No Image was found!](https://github.com/Incrementis/Javascript-semicolon-first-rule-/blob/master/wiki_images/Figure1.jpg)
 
