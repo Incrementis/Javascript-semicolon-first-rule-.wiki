@@ -1,5 +1,9 @@
 # Welcome to the Javascript-semicolon-first-rule- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 The rules of using semicolons in Javascript does not follow just one rule and should be learned, because its usage can evoke some trouble if not known.
 
 There are exactly three rules which should be remembered. This repository observes the first. The other two can be found here:
